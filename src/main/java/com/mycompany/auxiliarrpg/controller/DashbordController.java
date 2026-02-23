@@ -1,7 +1,6 @@
 package com.mycompany.auxiliarrpg.controller;
 
 import com.mycompany.auxiliarrpg.model.Campanha;
-import com.mycompany.auxiliarrpg.model.Monstro;
 import com.mycompany.auxiliarrpg.service.ArquivoService;
 import java.io.IOException;
 import java.net.URL;
@@ -35,8 +34,6 @@ public class DashbordController implements Initializable {
     private ObservableList<Campanha> campanhasData = FXCollections.observableArrayList();
 
     private Campanha campanhaSelecionada;
-
-    private List<Campanha> listadeCampanhas;
 
     @Override
     public void initialize(URL url, ResourceBundle rb) {
